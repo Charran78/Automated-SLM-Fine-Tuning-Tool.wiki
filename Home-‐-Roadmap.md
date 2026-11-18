@@ -1,7 +1,5 @@
-<p align="center">
-  <img src="images/LOGO.png" alt="Automated SLM Fine-Tuning Tool" width="240">
-</p>
-Welcome to the Automated-SLM-Fine-Tuning-Tool wiki!
+
+# Welcome to the Automated-SLM-Fine-Tuning-Tool wiki!
 
 
 ## 🚦 Estado actual y roadmap
